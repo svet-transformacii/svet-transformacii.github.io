@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Поддержать канал | Свет трансформации</title>
+<meta name="description" content="Поддержите канал «Свет трансформации» добровольным пожертвованием — картой Мир, Visa, Mastercard или через СБП.">
+<meta name="theme-color" content="#0b0909">
+<link rel="canonical" href="https://svet-transformacii.github.io/donat">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Свет трансформации">
+<meta property="og:title" content="Поддержать канал «Свет трансформации»">
+<meta property="og:description" content="Даже небольшое пожертвование помогает выпускать новые видео о Писании.">
+<meta property="og:url" content="https://svet-transformacii.github.io/donat">
+<meta property="og:image" content="https://svet-transformacii.github.io/og-donat.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0909'/%3E%3Cpath d='M9 29V15a7 7 0 0 1 14 0v14z' fill='%235a4038'/%3E%3Crect x='15' y='8.5' width='2' height='20.5' fill='%23fff3dc'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #0b0909; --bg-raised: #141010; --card: #1a1312; --line: #2e2220;
+    --text: #f4ede6; --muted: #b8aaa0; --faint: #85776e;
+    --gold: #deb86e; --red: #d8262d; --red-glow: rgba(216, 38, 45, .28); --light: #fff3dc;
+    --warn-bg: #2a2410; --warn-line: #6e5c1c; --warn-text: #f0dc9c;
+    --radius: 14px;
+    --sans: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --serif: Georgia, "Times New Roman", serif;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: 100%; max-width: 720px; margin: 0 auto; padding: 0 16px; }
+  @media (min-width: 640px) { .wrap { padding: 0 28px; } }
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { max-width: 1080px; display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 12px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; text-decoration: none; }
+  .brand svg { width: 26px; height: 26px; flex: none; }
+  .top-link { color: var(--muted); font-size: 15px; text-decoration: none; white-space: nowrap; }
+  @media (max-width: 479px) { .top-link .long { display: none; } .brand { font-size: 15px; } }
+
+  .hero { position: relative; overflow: hidden; text-align: center; padding: 56px 0 40px; }
+  .hero::before {
+    content: ""; position: absolute; left: 50%; top: -120px; width: 560px; height: 560px; transform: translateX(-50%);
+    background: radial-gradient(closest-side, rgba(255, 220, 160, .14), transparent); pointer-events: none;
+  }
+  .cross { position: relative; width: 22px; height: 46px; margin: 0 auto 22px; filter: drop-shadow(0 0 12px rgba(255, 220, 160, .7)); }
+  .eyebrow { position: relative; margin: 0 0 12px; color: var(--gold); font-size: 14px; letter-spacing: .14em; text-transform: uppercase; }
+  h1 { position: relative; margin: 0; font: 700 clamp(30px, 6vw, 44px)/1.15 var(--serif); }
+  .lead { position: relative; margin: 18px auto 0; max-width: 34em; color: var(--muted); }
+
+  .amounts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 30px 0 18px; }
+  .amounts a { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 8px; text-align: center; text-decoration: none; }
+  .amounts a:hover { border-color: var(--gold); }
+  .amounts strong { display: block; font-size: 22px; }
+  .amounts span { color: var(--faint); font-size: 13px; }
+  .btn {
+    display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%;
+    min-height: 58px; padding: 0 24px; border-radius: 999px; background: var(--red); color: #fff;
+    font-weight: 700; font-size: 19px; text-decoration: none; box-shadow: 0 10px 30px var(--red-glow);
+  }
+  .btn:hover { background: #e6333a; }
+  .btn:focus-visible { outline: 3px solid var(--light); outline-offset: 3px; }
+  .btn svg { width: 20px; height: 20px; }
+  .note { margin: 12px 0 0; text-align: center; color: var(--faint); font-size: 14px; }
+  .abroad { display: block; margin-top: 16px; text-align: center; color: var(--muted); font-size: 15px; }
+
+  .warn { display: flex; gap: 12px; align-items: flex-start; margin: 28px 0 0; padding: 16px 18px; background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: var(--radius); color: var(--warn-text); font-size: 16px; }
+  .warn svg { flex: none; width: 22px; height: 22px; margin-top: 2px; }
+  .warn p { margin: 0; }
+
+  section { padding: 40px 0; }
+  h2 { margin: 0 0 16px; font: 700 26px/1.2 var(--serif); }
+  .why { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  .why li { background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: var(--radius); padding: 16px 18px; color: var(--muted); }
+  .why strong { color: var(--text); }
+
+  .book { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; align-items: center; background: var(--bg-raised); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+  @media (min-width: 600px) { .book { grid-template-columns: 220px minmax(0, 1fr); } }
+  .book img { width: 100%; height: auto; display: block; border-radius: 10px; border: 1px solid var(--line); }
+  .book p { margin: 0 0 10px; color: var(--muted); }
+  .book a.more { color: var(--gold); font-weight: 600; text-decoration: none; }
+
+  .thanks { text-align: center; color: var(--light); font: italic 22px/1.5 var(--serif); padding: 8px 0 48px; }
+  footer { border-top: 1px solid var(--line); padding: 24px 0 32px; color: var(--faint); font-size: 14px; }
+  footer .wrap { max-width: 1080px; display: flex; flex-wrap: wrap; gap: 8px 22px; justify-content: space-between; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1a1312"/><path d="M9 29V15a7 7 0 0 1 14 0v14z" fill="#5a4038"/><rect x="15" y="8.5" width="2" height="20.5" fill="#fff3dc"/></svg>
+      Свет трансформации
+    </a>
+    <a class="top-link" href="https://www.youtube.com/@Светтрансформации" target="_blank" rel="noopener"><span class="long">Канал на </span>YouTube ↗</a>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <svg class="cross" viewBox="0 0 22 46" aria-hidden="true"><rect x="9" y="0" width="4" height="46" rx="1" fill="#fff3dc"/><rect x="0" y="11" width="22" height="4" rx="1" fill="#fff3dc"/></svg>
+      <p class="eyebrow">Поддержать канал</p>
+      <h1>Помогите нести свет Писания дальше</h1>
+      <p class="lead">«Свет трансформации» живёт благодаря зрителям. Если наши видео укрепляют вашу веру, вы можете поддержать канал добровольным пожертвованием — любой суммой.</p>
+
+      <div class="amounts">
+        <a href="https://app.lava.top/products/be0065ce-e2bc-4d61-b177-678a7652869f/7b039092-ac0e-44f6-86bd-cedfa26c901a?currency=RUB"><strong>50 ₽</strong><span>спасибо</span></a>
+        <a href="https://app.lava.top/products/be0065ce-e2bc-4d61-b177-678a7652869f/7b039092-ac0e-44f6-86bd-cedfa26c901a?currency=RUB"><strong>150 ₽</strong><span>поддержка</span></a>
+        <a href="https://app.lava.top/products/be0065ce-e2bc-4d61-b177-678a7652869f/7b039092-ac0e-44f6-86bd-cedfa26c901a?currency=RUB"><strong>500 ₽</strong><span>новое видео</span></a>
+      </div>
+      <a class="btn" href="https://app.lava.top/products/be0065ce-e2bc-4d61-b177-678a7652869f/7b039092-ac0e-44f6-86bd-cedfa26c901a?currency=RUB">
+        Поддержать канал
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <p class="note">Карта Мир, Visa, Mastercard или СБП · можно указать любую сумму и оставить комментарий</p>
+      <a class="abroad" href="https://app.lava.top/products/be0065ce-e2bc-4d61-b177-678a7652869f/7b039092-ac0e-44f6-86bd-cedfa26c901a?currency=USD">Вы за рубежом? Поддержать в долларах или евро →</a>
+
+      <div class="warn" role="note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0zM12 9v4M12 17h.01"/></svg>
+        <p><strong>Перед оплатой отключите VPN</strong> — иначе банк может отклонить платёж.</p>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>На что идёт ваша поддержка</h2>
+      <ul class="why">
+        <li><strong>Новые видео.</strong> Подготовка каждого выпуска — это часы работы с Писанием, текстом, озвучкой и монтажом.</li>
+        <li><strong>Ответы на ваши вопросы.</strong> Темы для разборов мы берём из ваших комментариев.</li>
+        <li><strong>Свободный доступ для всех.</strong> Видео на канале остаются бесплатными для каждого, кто ищет истину.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <h2>Хотите получить что-то взамен?</h2>
+      <div class="book">
+        <a href="./"><img src="cover-800.webp" width="800" height="449" alt="Обложка книги «Как распознать религиозный обман»" loading="lazy"></a>
+        <div>
+          <p>Наша книга «Как распознать религиозный обман — пока не стало слишком поздно» — практическое руководство в PDF, 60 страниц.</p>
+          <a class="more" href="./">Подробнее о книге →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <p class="thanks wrap">Спасибо вам! Да благословит вас Господь.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Свет трансформации</span>
+    <span>Пожертвования принимаются через платформу <a href="https://lava.top" target="_blank" rel="noopener">lava.top</a> · Пожертвования не возвращаются</span>
+  </div>
+</footer>
+</body>
+</html>
