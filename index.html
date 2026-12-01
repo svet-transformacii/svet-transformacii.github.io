@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как распознать религиозный обман — книга | Свет трансформации</title>
+<meta name="description" content="Практическое руководство в PDF (60 страниц): как действуют секты и лжеучители, какими приёмами манипулируют верующими и как защитить себя и своих близких.">
+<meta name="theme-color" content="#0b0909">
+<link rel="canonical" href="https://svet-transformacii.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Свет трансформации">
+<meta property="og:title" content="Как распознать религиозный обман — пока не стало слишком поздно">
+<meta property="og:description" content="Практическое руководство (PDF, 60 страниц) для верующих и их близких.">
+<meta property="og:url" content="https://svet-transformacii.github.io/">
+<meta property="og:image" content="https://svet-transformacii.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0909'/%3E%3Cpath d='M9 29V15a7 7 0 0 1 14 0v14z' fill='%23382a26'/%3E%3Crect x='15' y='8.5' width='2' height='20.5' fill='%23fff3dc'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="cover-800.webp" imagesrcset="cover-800.webp 800w, cover-1400.webp 1400w" imagesizes="(min-width: 1100px) 500px, (min-width: 760px) 720px, 100vw">
+<style>
+  :root {
+    --bg: #0b0909;
+    --bg-raised: #141010;
+    --card: #1a1312;
+    --line: #2e2220;
+    --text: #f4ede6;
+    --muted: #b8aaa0;
+    --faint: #85776e;
+    --red: #d8262d;
+    --red-deep: #8e1419;
+    --red-glow: rgba(216, 38, 45, .28);
+    --light: #fff3dc;
+    --warn-bg: #2a2410;
+    --warn-line: #6e5c1c;
+    --warn-text: #f0dc9c;
+    --radius: 14px;
+    --max: 1080px;
+    --sans: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --serif: Georgia, "Times New Roman", serif;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 var(--sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: inherit; }
+  .wrap { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 16px; }
+  @media (min-width: 640px) { .wrap { padding: 0 28px; } }
+
+  /* Header */
+  .top { border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 12px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: .02em; text-decoration: none; }
+  .brand-mark { width: 26px; height: 26px; flex: none; }
+  .top-link { color: var(--muted); font-size: 15px; text-decoration: none; white-space: nowrap; }
+  .top-link:hover { color: var(--text); }
+  @media (max-width: 479px) { .top-link .long { display: none; } .brand { font-size: 15px; } }
+
+  /* Hero */
+  .hero { position: relative; overflow: hidden; padding: 44px 0 56px; }
+  .hero::before {
+    content: ""; position: absolute; inset: -20% 0 auto 50%; width: 520px; height: 520px; transform: translateX(-50%);
+    background: radial-gradient(closest-side, rgba(255, 243, 220, .10), transparent);
+    pointer-events: none;
+  }
+  .hero-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; align-items: center; }
+  @media (min-width: 1100px) { .hero-grid { grid-template-columns: minmax(0, 1fr) 500px; gap: 48px; } .hero { padding: 72px 0 88px; } }
+  @media (max-width: 1099px) { .hero .cover { max-width: min(100%, 720px); } }
+  .eyebrow { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 18px; color: var(--muted); font-size: 14px; letter-spacing: .06em; text-transform: uppercase; }
+  .eyebrow::before { content: ""; width: 22px; height: 2px; background: var(--red); }
+  h1, h2, h3 { line-height: 1.15; margin: 0; letter-spacing: -.01em; }
+  h1 { font-size: clamp(30px, 5.6vw, 46px); font-weight: 800; }
+  .lead { margin: 20px 0 0; color: var(--muted); font-size: clamp(17px, 2.2vw, 19px); max-width: 36em; }
+  .cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; margin-top: 30px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    min-height: 56px; padding: 0 28px; border-radius: 999px;
+    background: var(--red); color: #fff; font-weight: 700; font-size: 18px; text-decoration: none;
+    box-shadow: 0 10px 30px var(--red-glow);
+    transition: transform .15s ease, background-color .15s ease;
+  }
+  .btn:hover { background: #e6333a; transform: translateY(-1px); }
+  .btn:focus-visible { outline: 3px solid var(--light); outline-offset: 3px; }
+  .btn svg { width: 18px; height: 18px; }
+  .meta { color: var(--faint); font-size: 14px; }
+  .meta strong { color: var(--muted); font-weight: 600; }
+  .cover {
+    border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line);
+    box-shadow: 0 30px 80px rgba(0, 0, 0, .6), 0 0 0 1px rgba(255, 243, 220, .04);
+  }
+
+  /* Sections */
+  section { padding: 56px 0; }
+  @media (min-width: 960px) { section { padding: 80px 0; } }
+  .alt { background: var(--bg-raised); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  h2 { font-size: clamp(26px, 4.4vw, 38px); font-weight: 800; }
+  .section-intro { margin: 14px 0 0; color: var(--muted); max-width: 40em; }
+
+  /* Quote */
+  .quote { text-align: center; padding-top: 64px; padding-bottom: 64px; }
+  .quote blockquote { margin: 0 auto; max-width: 30em; font: italic clamp(22px, 3.6vw, 30px)/1.45 var(--serif); color: var(--light); }
+  .quote cite { display: block; margin-top: 16px; color: var(--faint); font: normal 15px var(--sans); letter-spacing: .08em; text-transform: uppercase; }
+
+  /* Cards */
+  .cards { display: grid; gap: 16px; margin-top: 32px; }
+  @media (min-width: 760px) { .cards { grid-template-columns: repeat(3, 1fr); } }
+  .card { background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--red); border-radius: var(--radius); padding: 22px 22px 24px; }
+  .card h3 { font-size: 19px; margin-bottom: 10px; }
+  .card p { margin: 0; color: var(--muted); font-size: 16px; }
+
+  /* Contents list */
+  .toc { list-style: none; counter-reset: item; padding: 0; margin: 32px 0 0; display: grid; gap: 12px; }
+  @media (min-width: 760px) { .toc { grid-template-columns: 1fr 1fr; gap: 14px 28px; } }
+  .toc li { counter-increment: item; display: grid; grid-template-columns: 40px 1fr; gap: 12px; align-items: start; padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .toc li::before {
+    content: counter(item, decimal-leading-zero); color: var(--red); font-weight: 800; font-size: 15px;
+    line-height: 1.6; font-variant-numeric: tabular-nums;
+  }
+
+  /* Preview */
+  .pages { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; margin-top: 32px; align-items: start; }
+  @media (min-width: 760px) { .pages { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; } }
+  .pages figure { margin: 0; }
+  .pages img { border-radius: 10px; border: 1px solid var(--line); background: #0d0a0a; }
+  .pages figcaption { margin-top: 10px; color: var(--faint); font-size: 14px; }
+
+  /* Audience */
+  .who { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 14px; }
+  @media (min-width: 760px) { .who { grid-template-columns: repeat(3, 1fr); } }
+  .who li { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; color: var(--text); }
+  .who li span { display: block; color: var(--red); font-size: 22px; line-height: 1; margin-bottom: 10px; }
+
+  /* Steps */
+  .steps { list-style: none; padding: 0; margin: 32px 0 0; display: grid; gap: 16px; }
+  @media (min-width: 760px) { .steps { grid-template-columns: repeat(3, 1fr); } }
+  .steps li { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+  .steps .n {
+    display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%;
+    background: var(--red-deep); color: #fff; font-weight: 800; margin-bottom: 12px;
+  }
+  .steps h3 { font-size: 18px; margin-bottom: 6px; }
+  .steps p { margin: 0; color: var(--muted); font-size: 16px; }
+  .warn {
+    display: flex; gap: 14px; align-items: flex-start; margin-top: 22px; padding: 18px 20px;
+    background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: var(--radius); color: var(--warn-text);
+  }
+  .warn svg { flex: none; width: 22px; height: 22px; margin-top: 2px; }
+  .warn p { margin: 0; }
+
+  /* FAQ */
+  .faq { margin-top: 28px; border-top: 1px solid var(--line); }
+  .faq details { border-bottom: 1px solid var(--line); }
+  .faq summary {
+    list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px;
+    padding: 18px 0; font-weight: 700; font-size: 17px;
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; color: var(--red); font-size: 24px; font-weight: 400; line-height: 1; transition: transform .2s ease; }
+  .faq details[open] summary::after { transform: rotate(45deg); }
+  .faq summary:focus-visible { outline: 2px solid var(--light); outline-offset: 4px; }
+  .faq p { margin: 0 0 18px; color: var(--muted); max-width: 46em; }
+
+  /* Final CTA */
+  .final { text-align: center; position: relative; overflow: hidden; }
+  .final::before {
+    content: ""; position: absolute; left: 50%; top: 0; bottom: 0; width: 2px; transform: translateX(-50%);
+    background: linear-gradient(transparent, rgba(255, 243, 220, .35), transparent);
+  }
+  .final .inner { position: relative; background: var(--bg); padding: 8px 0; }
+  .final p { color: var(--muted); max-width: 32em; margin: 14px auto 0; }
+  .final .cta-row { justify-content: center; }
+  .price { font-size: 40px; font-weight: 800; margin-top: 22px; }
+
+  /* Footer */
+  footer { border-top: 1px solid var(--line); padding: 28px 0 36px; color: var(--faint); font-size: 14px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 22px; justify-content: space-between; }
+  footer a { color: var(--muted); }
+
+  /* Sticky mobile buy bar */
+  .buybar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    background: rgba(11, 9, 9, .94); border-top: 1px solid var(--line);
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    transform: translateY(110%); transition: transform .25s ease;
+  }
+  .buybar.show { transform: none; }
+  .buybar .p { font-weight: 800; font-size: 20px; }
+  .buybar .p small { display: block; color: var(--faint); font-weight: 400; font-size: 12px; }
+  .buybar .btn { min-height: 46px; padding: 0 22px; font-size: 16px; box-shadow: none; }
+  @media (min-width: 960px) { .buybar { display: none; } }
+  @media (max-width: 959px) { body { padding-bottom: 72px; } }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1a1312"/><path d="M9 29V15a7 7 0 0 1 14 0v14z" fill="#5a4038"/><rect x="15" y="8.5" width="2" height="20.5" fill="#fff3dc"/></svg>
+      Свет трансформации
+    </a>
+    <a class="top-link" href="https://www.youtube.com/@Светтрансформации" target="_blank" rel="noopener"><span class="long">Канал на </span>YouTube ↗</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Практическое руководство · PDF</p>
+        <h1>Как распознать религиозный обман — пока не стало слишком поздно</h1>
+        <p class="lead">Обман редко выглядит как зло. Он приходит с улыбкой, добрым словом и протянутой рукой помощи. Эта книга поможет вовремя увидеть опасность и защитить себя и своих близких.</p>
+        <div class="cta-row">
+          <a class="btn" href="https://app.lava.top/products/a6f5363f-c3cb-4ae0-9e5a-48118ccf6f20">
+            Купить книгу — 1&nbsp;700&nbsp;₽
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <span class="meta"><strong>60 страниц</strong> · доступ сразу после оплаты</span>
+        </div>
+      </div>
+      <img class="cover" src="cover-800.webp" srcset="cover-800.webp 800w, cover-1400.webp 1400w" sizes="(min-width: 1100px) 500px, (min-width: 760px) 720px, 100vw" width="1400" height="786" alt="Обложка книги «Как распознать религиозный обман, который уже приняли миллионы — пока не стало слишком поздно»">
+    </div>
+  </section>
+
+  <div class="alt">
+    <div class="wrap quote">
+      <blockquote>«Берегитесь лжепророков, которые приходят к вам в овечьей одежде, а внутри суть волки хищные»</blockquote>
+      <cite>Евангелие от Матфея 7:15</cite>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>Ловушка для души</h2>
+      <p class="section-intro">Каждый год тысячи верующих отдают лжеучителям деньги, время, семью и душевный покой. Эта угроза незаметна — и именно поэтому так опасна.</p>
+      <div class="cards">
+        <div class="card">
+          <h3>Масштаб проблемы</h3>
+          <p>Это не только потерянные деньги. Жертвы теряют контроль над собственной жизнью, разрывают отношения с семьёй и друзьями, а душевные раны остаются на годы.</p>
+        </div>
+        <div class="card">
+          <h3>Кто в опасности</h3>
+          <p>В ловушку попадают не только наивные люди. Среди жертв — учёные, врачи, юристы и предприниматели. Уязвимость — часть человеческой природы, и манипуляторы это знают.</p>
+        </div>
+        <div class="card">
+          <h3>Цель этой книги</h3>
+          <p>Дать вам конкретные знания, чтобы распознать опасность на самом раннем этапе: методы вербовки, психологические ловушки, реальные истории и практические шаги защиты.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2>Что внутри</h2>
+      <p class="section-intro">60 страниц без воды: признаки, схемы, реальные случаи и чёткие шаги — что делать, если беда уже рядом.</p>
+      <ol class="toc">
+        <li>Что такое религиозное мошенничество и чем деструктивная группа отличается от настоящей веры</li>
+        <li>Главные признаки секты: культ лидера, «исключительность» учения, изоляция и контроль</li>
+        <li>Как людей заманивают: выбор жертвы, «бомбардировка любовью», постепенное внедрение учения</li>
+        <li>Страх, вина и стыд как инструменты давления</li>
+        <li>Финансовые схемы под видом пожертвований</li>
+        <li>Кто в группе риска — и почему умные, образованные люди тоже попадаются</li>
+        <li>Реальные истории: «целители» и «пророки», «строительство храма», тотальный контроль</li>
+        <li>Как помочь близкому выйти из секты — и чего ему никогда не говорить</li>
+        <li>Памятки для родителей, детей и подростков</li>
+        <li>Как восстановиться после обмана: душевно, финансово и в отношениях</li>
+        <li>Куда обращаться за помощью</li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Загляните внутрь</h2>
+      <p class="section-intro">Несколько страниц из книги — так выглядит руководство на экране телефона или компьютера.</p>
+      <div class="pages">
+        <figure>
+          <img src="page-05-700.webp" srcset="page-05-700.webp 700w, page-05.webp 1400w" sizes="(min-width: 760px) 50vw, 100vw" width="1400" height="789" loading="lazy" alt="Страница «Как люди попадают в ловушку?» — четыре этапа вербовки">
+          <figcaption>Четыре этапа вербовки</figcaption>
+        </figure>
+        <figure>
+          <img src="page-08-700.webp" srcset="page-08-700.webp 700w, page-08.webp 1400w" sizes="(min-width: 760px) 50vw, 100vw" width="1400" height="789" loading="lazy" alt="Страница «Страх, вина и стыд как инструменты»">
+          <figcaption>Страх, вина и стыд как инструменты</figcaption>
+        </figure>
+        <figure>
+          <img src="page-14-700.webp" srcset="page-14-700.webp 700w, page-14.webp 1400w" sizes="(min-width: 760px) 50vw, 100vw" width="1400" height="911" loading="lazy" alt="Страница «Правила техники безопасности при столкновении с религиозной проповедью»">
+          <figcaption>Правила «техники безопасности»</figcaption>
+        </figure>
+        <figure>
+          <img src="page-38-700.webp" srcset="page-38-700.webp 700w, page-38.webp 1400w" sizes="(min-width: 760px) 50vw, 100vw" width="1400" height="789" loading="lazy" alt="Страница «Памятка для родителей»">
+          <figcaption>Памятка для родителей</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2>Для кого эта книга</h2>
+      <ul class="who">
+        <li><span>✦</span>Для верующих, которые хотят отличать истинное учение от манипуляции</li>
+        <li><span>✦</span>Для тех, чей близкий уже попал в подозрительную группу</li>
+        <li><span>✦</span>Для родителей, которые хотят уберечь детей</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="kak-kupit">
+    <div class="wrap">
+      <h2>Как купить</h2>
+      <ol class="steps">
+        <li>
+          <span class="n">1</span>
+          <h3>Нажмите «Купить книгу»</h3>
+          <p>Откроется защищённая страница оплаты на платформе lava.top.</p>
+        </li>
+        <li>
+          <span class="n">2</span>
+          <h3>Оплатите удобным способом</h3>
+          <p>Картой российского банка (Мир, Visa, Mastercard) или через СБП. Из-за рубежа — зарубежной картой.</p>
+        </li>
+        <li>
+          <span class="n">3</span>
+          <h3>Скачайте книгу</h3>
+          <p>Сразу после оплаты откроется доступ к файлу PDF, а на вашу почту придёт письмо.</p>
+        </li>
+      </ol>
+      <div class="warn" role="note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0zM12 9v4M12 17h.01"/></svg>
+        <p><strong>Перед оплатой отключите VPN</strong> — иначе банк может отклонить платёж. После оплаты VPN можно снова включить.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2>Вопросы и ответы</h2>
+      <div class="faq">
+        <details>
+          <summary>Как я получу книгу?</summary>
+          <p>Сразу после оплаты на странице lava.top откроется доступ к файлу PDF — нажмите на него, чтобы скачать. Также на почту, указанную при оплате, придёт письмо.</p>
+        </details>
+        <details>
+          <summary>Можно ли читать на телефоне?</summary>
+          <p>Да. PDF открывается на любом смартфоне, планшете и компьютере.</p>
+        </details>
+        <details>
+          <summary>Платёж не проходит. Что делать?</summary>
+          <p>Отключите VPN и попробуйте снова. Если банк всё равно отклоняет платёж, попробуйте карту другого банка или оплату через СБП.</p>
+        </details>
+        <details>
+          <summary>Я живу не в России. Смогу оплатить?</summary>
+          <p>Да. Страница оплаты принимает зарубежные карты Visa и Mastercard.</p>
+        </details>
+        <details>
+          <summary>Это безопасно?</summary>
+          <p>Оплата проходит на платформе lava.top. Мы не видим и не храним данные вашей карты.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <div class="inner">
+        <h2>Не дайте себя обмануть</h2>
+        <p>Знание — лучшая защита. Прочитайте сами и поделитесь с теми, кого любите.</p>
+        <div class="price">1&nbsp;700&nbsp;₽</div>
+        <div class="cta-row">
+          <a class="btn" href="https://app.lava.top/products/a6f5363f-c3cb-4ae0-9e5a-48118ccf6f20">Купить книгу</a>
+        </div>
+        <p class="meta" style="margin-top:14px">PDF, 60 страниц · Мир, СБП, Visa, Mastercard</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Свет трансформации</span>
+    <span><a href="https://www.youtube.com/@Светтрансформации" target="_blank" rel="noopener">Канал на YouTube</a> · Оплата и доставка — <a href="https://lava.top" target="_blank" rel="noopener">lava.top</a></span>
+  </div>
+</footer>
+
+<div class="buybar" id="buybar" aria-hidden="true">
+  <div class="p">1&nbsp;700&nbsp;₽<small>PDF, 60 страниц</small></div>
+  <a class="btn" href="https://app.lava.top/products/a6f5363f-c3cb-4ae0-9e5a-48118ccf6f20" tabindex="-1">Купить книгу</a>
+</div>
+
+<script>
+  // Show the sticky buy bar on phones once the hero button scrolls out of view
+  (function () {
+    var bar = document.getElementById('buybar');
+    var heroBtn = document.querySelector('.hero .btn');
+    var finalSec = document.querySelector('.final');
+    if (!('IntersectionObserver' in window) || !bar || !heroBtn) return;
+    var heroVisible = true, finalVisible = false;
+    function update() { bar.classList.toggle('show', !heroVisible && !finalVisible); }
+    new IntersectionObserver(function (e) { heroVisible = e[0].isIntersecting; update(); }).observe(heroBtn);
+    if (finalSec) new IntersectionObserver(function (e) { finalVisible = e[0].isIntersecting; update(); }).observe(finalSec);
+  })();
+</script>
+</body>
+</html>
