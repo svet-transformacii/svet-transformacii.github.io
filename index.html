@@ -90,6 +90,16 @@
   .btn:focus-visible { outline: 3px solid var(--light); outline-offset: 3px; }
   .btn svg { width: 18px; height: 18px; }
   .meta { color: var(--faint); font-size: 14px; }
+  .abroad { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; margin-top: 22px; color: var(--muted); font-size: 16px; }
+  .abroad span { flex-basis: 100%; }
+  .abroad.center { justify-content: center; }
+  .cur {
+    display: inline-flex; align-items: center; justify-content: center; min-width: 76px; min-height: 48px; padding: 0 20px;
+    border: 1px solid var(--faint); border-radius: 999px; color: var(--text); font-weight: 700; font-size: 18px; text-decoration: none;
+    transition: border-color .15s ease, background-color .15s ease;
+  }
+  .cur:hover { border-color: var(--light); background: var(--card); }
+  .cur:focus-visible { outline: 3px solid var(--light); outline-offset: 3px; }
   .meta strong { color: var(--muted); font-weight: 600; }
   .cover {
     border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line);
@@ -222,11 +232,16 @@
         <h1>Как распознать религиозный обман — пока не стало слишком поздно</h1>
         <p class="lead">Обман редко выглядит как зло. Он приходит с улыбкой, добрым словом и протянутой рукой помощи. Эта книга поможет вовремя увидеть опасность и защитить себя и своих близких.</p>
         <div class="cta-row">
-          <a class="btn" href="https://app.lava.top/products/a6f5363f-c3cb-4ae0-9e5a-48118ccf6f20">
-            Купить книгу — 1&nbsp;700&nbsp;₽
+          <a class="btn" href="https://app.lava.top/products/a6f5363f-c3cb-4ae0-9e5a-48118ccf6f20?currency=RUB">
+            Купить книгу — 490&nbsp;₽
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
           <span class="meta"><strong>60 страниц</strong> · доступ сразу после оплаты</span>
+        </div>
+        <div class="abroad">
+          <span>Живёте не в России? Оплатите в долларах или евро:</span>
+          <a class="cur" href="https://app.lava.top/products/a6f5363f-c3cb-4ae0-9e5a-48118ccf6f20?currency=USD" aria-label="Купить книгу за 6 долларов">6&nbsp;$</a>
+          <a class="cur" href="https://app.lava.top/products/a6f5363f-c3cb-4ae0-9e5a-48118ccf6f20?currency=EUR" aria-label="Купить книгу за 6 евро">6&nbsp;€</a>
         </div>
       </div>
       <img class="cover" src="cover-800.webp" srcset="cover-800.webp 800w, cover-1400.webp 1400w" sizes="(min-width: 1100px) 500px, (min-width: 760px) 720px, 100vw" width="1400" height="786" alt="Обложка книги «Как распознать религиозный обман, который уже приняли миллионы — пока не стало слишком поздно»">
@@ -329,7 +344,7 @@
         <li>
           <span class="n">2</span>
           <h3>Оплатите удобным способом</h3>
-          <p>Картой российского банка (Мир, Visa, Mastercard) или через СБП. Из-за рубежа — зарубежной картой.</p>
+          <p>В рублях — картой российского банка (Мир, Visa, Mastercard) или через СБП. В долларах и евро — зарубежной картой, через PayPal или Apple Pay.</p>
         </li>
         <li>
           <span class="n">3</span>
@@ -358,11 +373,11 @@
         </details>
         <details>
           <summary>Платёж не проходит. Что делать?</summary>
-          <p>Отключите VPN и попробуйте снова. Если банк всё равно отклоняет платёж, попробуйте карту другого банка или оплату через СБП.</p>
+          <p>Отключите VPN и попробуйте снова. Если банк всё равно отклоняет платёж, попробуйте карту другого банка или оплату через СБП. Проверьте и валюту: рубли — для российских карт, доллары или евро — для карт других стран. Карты некоторых банков Беларуси и Казахстана платформа не принимает.</p>
         </details>
         <details>
           <summary>Я живу не в России. Смогу оплатить?</summary>
-          <p>Да. Страница оплаты принимает зарубежные карты Visa и Mastercard.</p>
+          <p>Да. Выберите оплату в долларах или евро: 6&nbsp;$ или 6&nbsp;€. Подойдёт зарубежная карта Visa или Mastercard, PayPal или Apple Pay.</p>
         </details>
         <details>
           <summary>Это безопасно?</summary>
@@ -377,11 +392,16 @@
       <div class="inner">
         <h2>Не дайте себя обмануть</h2>
         <p>Знание — лучшая защита. Прочитайте сами и поделитесь с теми, кого любите.</p>
-        <div class="price">1&nbsp;700&nbsp;₽</div>
+        <div class="price">490&nbsp;₽</div>
         <div class="cta-row">
-          <a class="btn" href="https://app.lava.top/products/a6f5363f-c3cb-4ae0-9e5a-48118ccf6f20">Купить книгу</a>
+          <a class="btn" href="https://app.lava.top/products/a6f5363f-c3cb-4ae0-9e5a-48118ccf6f20?currency=RUB">Купить книгу</a>
         </div>
-        <p class="meta" style="margin-top:14px">PDF, 60 страниц · Мир, СБП, Visa, Mastercard</p>
+        <div class="abroad center">
+          <span>Живёте не в России? Оплатите в долларах или евро:</span>
+          <a class="cur" href="https://app.lava.top/products/a6f5363f-c3cb-4ae0-9e5a-48118ccf6f20?currency=USD" aria-label="Купить книгу за 6 долларов">6&nbsp;$</a>
+          <a class="cur" href="https://app.lava.top/products/a6f5363f-c3cb-4ae0-9e5a-48118ccf6f20?currency=EUR" aria-label="Купить книгу за 6 евро">6&nbsp;€</a>
+        </div>
+        <p class="meta" style="margin-top:18px">PDF, 60 страниц · Мир, СБП, Visa, Mastercard, PayPal</p>
       </div>
     </div>
   </section>
@@ -395,7 +415,7 @@
 </footer>
 
 <div class="buybar" id="buybar" aria-hidden="true">
-  <div class="p">1&nbsp;700&nbsp;₽<small>PDF, 60 страниц</small></div>
+  <div class="p">490&nbsp;₽<small>или 6&nbsp;$ / 6&nbsp;€</small></div>
   <a class="btn" href="https://app.lava.top/products/a6f5363f-c3cb-4ae0-9e5a-48118ccf6f20" tabindex="-1">Купить книгу</a>
 </div>
 

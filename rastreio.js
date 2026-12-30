@@ -2,10 +2,13 @@
 (function () {
   var GA_ID = 'G-B6DNSMGZXH';
 
-  var s = document.createElement('script');
-  s.async = true;
-  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
-  document.head.appendChild(s);
+  // Só envia dados no site publicado: abrir a prévia no computador não conta como visita.
+  if (location.hostname === 'svet-transformacii.github.io') {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+  }
 
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
@@ -15,8 +18,11 @@
     allow_ad_personalization_signals: false
   });
 
-  // Página do livro: topo, final ou barra_fixa.
+  // Página do livro: topo, final ou barra_fixa; em dólar e euro, com a moeda junto (topo_dolar, final_euro).
   function botaoLivro(link) {
+    if (link.matches('.cur')) {
+      return (link.closest('.final') ? 'final' : 'topo') + (/currency=EUR/.test(link.href) ? '_euro' : '_dolar');
+    }
     if (link.closest('#buybar')) return 'barra_fixa';
     if (link.closest('.final')) return 'final';
     if (link.closest('.hero')) return 'topo';
