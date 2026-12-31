@@ -19,7 +19,11 @@
   });
 
   // Página do livro: topo, final ou barra_fixa; em dólar e euro, com a moeda junto (topo_dolar, final_euro).
+  // Livro dos vídeos anteriores: livro_antigo, livro_antigo_dolar, livro_antigo_euro.
   function botaoLivro(link) {
+    if (link.closest('.earlier')) {
+      return 'livro_antigo' + (/currency=EUR/.test(link.href) ? '_euro' : /currency=USD/.test(link.href) ? '_dolar' : '');
+    }
     if (link.matches('.cur')) {
       return (link.closest('.final') ? 'final' : 'topo') + (/currency=EUR/.test(link.href) ? '_euro' : '_dolar');
     }
